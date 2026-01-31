@@ -1,0 +1,91 @@
+header {
+    border-bottom: 2px solid #FFAA00;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+header h1 {
+    font-size: 4em;
+    color: #FF2B00;
+    text-align: center;
+    margin-top: 20px;
+}
+
+section {
+    margin: 15px;
+}
+
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    margin-bottom: 20px;
+    animation: fadeIn 2s;
+}
+
+.name {
+    font-size: 1.5em;
+    color: #FF2B00;
+    text-decoration: underline;
+
+}
+
+h2 {
+    font-size: 2.5em;
+    color: #FFAA00;
+
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: #333333;
+    margin: 15px;
+}
+
+ul {
+    margin-left: 30px;
+}
+
+li {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+
+}
+
+button {
+    background-color: #FF2B00;
+    color: white;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    border-radius: 5px;
+    border: none;
+
+}
+
+button:hover {
+    background-color: #FFAA00;
+    cursor: pointer;
+}
+
+.Message {
+    font-size: 1.2em;
+    color: #333333;
+    margin-top: 20px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
